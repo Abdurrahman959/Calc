@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/header_matrix"
+            android:textColor="@color/accent_orange"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginTop="50dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSize2"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/btn_2x2"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/btn_dark"
+                android:layout_marginEnd="4dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSize3"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/btn_3x3"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/btn_dark"
+                android:layout_marginHorizontal="2dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSize4"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/btn_4x4"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/btn_dark"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvMatrixALabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_matrix_a"
+            android:textColor="@color/text_gray"
+            android:layout_marginTop="16dp"/>
+
+        <GridLayout
+            android:id="@+id/gridMatrixA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="8dp"
+            android:columnCount="2"
+            android:rowCount="2">
+            <!-- Dynamic EditTexts will be added here -->
+        </GridLayout>
+
+        <TextView
+            android:id="@+id/tvMatrixBLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_matrix_b"
+            android:textColor="@color/text_gray"
+            android:layout_marginTop="16dp"/>
+
+        <GridLayout
+            android:id="@+id/gridMatrixB"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="8dp"
+            android:columnCount="2"
+            android:rowCount="2">
+            <!-- Dynamic EditTexts will be added here -->
+        </GridLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            app:cardBackgroundColor="@color/btn_dark"
+            app:cardCornerRadius="8dp"
+            app:strokeWidth="0dp">
+
+            <TextView
+                android:id="@+id/tvMatrixResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="80dp"
+                android:padding="16dp"
+                android:text="@string/placeholder_matrix_result"
+                android:textColor="@color/result_green"
+                android:textSize="16sp"
+                android:fontFamily="monospace"/>
+        </com.google.android.material.card.MaterialCardView>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:columnCount="3">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDet"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="@string/btn_det_a"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/btn_dark" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTranspose"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="@string/btn_trans_a"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/btn_dark" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnInverse"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="@string/btn_inv_a"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/btn_dark" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMatrixAdd"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="@string/btn_matrix_add"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/btn_dark" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMatrixSub"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="@string/btn_matrix_sub"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/btn_dark" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMatrixMul"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="@string/btn_matrix_mul"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/btn_dark" />
+        </GridLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

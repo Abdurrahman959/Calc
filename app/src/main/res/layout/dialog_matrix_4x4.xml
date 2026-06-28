@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:columnCount="4"
+    android:rowCount="4"
+    android:padding="16dp"
+    android:alignmentMode="alignMargins">
+
+    <EditText android:id="@+id/m00" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a11" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+    <EditText android:id="@+id/m01" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a12" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+    <EditText android:id="@+id/m02" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a13" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+    <EditText android:id="@+id/m03" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a14" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+
+    <EditText android:id="@+id/m10" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a21" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+    <EditText android:id="@+id/m11" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a22" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+    <EditText android:id="@+id/m12" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a23" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+    <EditText android:id="@+id/m13" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a24" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+
+    <EditText android:id="@+id/m20" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a31" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+    <EditText android:id="@+id/m21" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a32" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+    <EditText android:id="@+id/m22" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a33" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+    <EditText android:id="@+id/m23" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a34" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+
+    <EditText android:id="@+id/m30" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a41" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+    <EditText android:id="@+id/m31" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a42" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+    <EditText android:id="@+id/m32" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a43" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+    <EditText android:id="@+id/m33" android:layout_width="45dp" android:layout_height="wrap_content" android:hint="@string/hint_matrix_a44" android:inputType="numberDecimal|numberSigned" android:importantForAutofill="no" android:gravity="center" />
+
+</GridLayout>

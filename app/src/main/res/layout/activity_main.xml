@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvFormula"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="100dp"
+        android:gravity="end"
+        android:textColor="@color/text_gray"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="120 + 75 + 5 + 25" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="8dp"
+        android:gravity="end"
+        android:text="@string/btn_0"
+        android:textColor="@color/white"
+        android:textSize="64sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvFormula"
+        tools:text="225" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="32dp"
+        android:background="@color/bg_dark"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvResult">
+
+        <!-- Advanced Mode Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAdvanced"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/btn_advanced"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toTopOf="@+id/btnSin"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/RoundedButton" />
+
+        <!-- Scientific Row 1 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSin"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_sin"
+            android:textColor="@color/accent_orange"
+            android:textSize="18sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toTopOf="@+id/btnSinh"
+            app:layout_constraintEnd_toStartOf="@+id/btnCos"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnAdvanced"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCos"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_cos"
+            android:textColor="@color/accent_orange"
+            android:textSize="18sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btnSin"
+            app:layout_constraintEnd_toStartOf="@+id/btnTan"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnSin"
+            app:layout_constraintTop_toTopOf="@id/btnSin"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTan"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_tan"
+            android:textColor="@color/accent_orange"
+            android:textSize="18sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btnSin"
+            app:layout_constraintEnd_toStartOf="@+id/btnLog"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnCos"
+            app:layout_constraintTop_toTopOf="@id/btnSin"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLog"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_log"
+            android:textColor="@color/accent_orange"
+            android:textSize="18sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btnSin"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnTan"
+            app:layout_constraintTop_toTopOf="@id/btnSin"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <!-- Scientific Row 2 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSinh"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_sinh"
+            android:textColor="@color/accent_orange"
+            android:textSize="16sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toTopOf="@+id/btnSquare"
+            app:layout_constraintEnd_toStartOf="@+id/btnCosh"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnSin"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCosh"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_cosh"
+            android:textColor="@color/accent_orange"
+            android:textSize="16sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btnSinh"
+            app:layout_constraintEnd_toStartOf="@+id/btnTanh"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnSinh"
+            app:layout_constraintTop_toTopOf="@id/btnSinh"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTanh"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_tanh"
+            android:textColor="@color/accent_orange"
+            android:textSize="16sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btnSinh"
+            app:layout_constraintEnd_toStartOf="@+id/btnSqrt"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnCosh"
+            app:layout_constraintTop_toTopOf="@id/btnSinh"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSqrt"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_sqrt"
+            android:textColor="@color/accent_orange"
+            android:textSize="20sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btnSinh"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnTanh"
+            app:layout_constraintTop_toTopOf="@id/btnSinh"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <!-- Scientific Row 3 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSquare"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_square"
+            android:textColor="@color/accent_orange"
+            android:textSize="18sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toTopOf="@+id/btnAC"
+            app:layout_constraintEnd_toStartOf="@+id/btnBracketOpen"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnSinh"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBracketOpen"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_bracket_open"
+            android:textColor="@color/accent_orange"
+            android:textSize="20sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btnSquare"
+            app:layout_constraintEnd_toStartOf="@+id/btnBracketClose"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnSquare"
+            app:layout_constraintTop_toTopOf="@id/btnSquare"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBracketClose"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_bracket_close"
+            android:textColor="@color/accent_orange"
+            android:textSize="20sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btnSquare"
+            app:layout_constraintEnd_toStartOf="@+id/btnPi"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnBracketOpen"
+            app:layout_constraintTop_toTopOf="@id/btnSquare"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPi"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_pi"
+            android:textColor="@color/accent_orange"
+            android:textSize="20sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btnSquare"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnBracketClose"
+            app:layout_constraintTop_toTopOf="@id/btnSquare"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <!-- Row 1 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAC"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_ac"
+            android:textColor="@color/accent_orange"
+            android:textSize="20sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toTopOf="@+id/btn7"
+            app:layout_constraintEnd_toStartOf="@+id/btnDelete"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnSquare"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDelete"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:textColor="@color/accent_orange"
+            app:backgroundTint="@color/btn_dark"
+            app:icon="@drawable/ic_backspace"
+            app:iconGravity="textStart"
+            app:iconPadding="0dp"
+            app:iconTint="@color/accent_orange"
+            app:layout_constraintBottom_toBottomOf="@id/btnAC"
+            app:layout_constraintEnd_toStartOf="@+id/btnPercent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnAC"
+            app:layout_constraintTop_toTopOf="@id/btnAC"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPercent"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_percent"
+            android:textColor="@color/accent_orange"
+            android:textSize="20sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btnAC"
+            app:layout_constraintEnd_toStartOf="@+id/btnDivide"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnDelete"
+            app:layout_constraintTop_toTopOf="@id/btnAC"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDivide"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_divide"
+            android:textColor="@color/accent_orange"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btnAC"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnPercent"
+            app:layout_constraintTop_toTopOf="@id/btnAC"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <!-- Row 2 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn7"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_7"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toTopOf="@+id/btn4"
+            app:layout_constraintEnd_toStartOf="@+id/btn8"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnAC"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn8"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_8"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btn7"
+            app:layout_constraintEnd_toStartOf="@+id/btn9"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btn7"
+            app:layout_constraintTop_toTopOf="@id/btn7"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn9"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_9"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btn7"
+            app:layout_constraintEnd_toStartOf="@+id/btnMultiply"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btn8"
+            app:layout_constraintTop_toTopOf="@id/btn7"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMultiply"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_multiply"
+            android:textColor="@color/accent_orange"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btn7"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btn9"
+            app:layout_constraintTop_toTopOf="@id/btn7"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <!-- Row 3 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn4"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_4"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toTopOf="@+id/btn1"
+            app:layout_constraintEnd_toStartOf="@+id/btn5"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn7"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn5"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_5"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btn4"
+            app:layout_constraintEnd_toStartOf="@+id/btn6"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btn4"
+            app:layout_constraintTop_toTopOf="@id/btn4"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn6"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_6"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btn4"
+            app:layout_constraintEnd_toStartOf="@+id/btnSubtract"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btn5"
+            app:layout_constraintTop_toTopOf="@id/btn4"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSubtract"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_subtract"
+            android:textColor="@color/accent_orange"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btn4"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btn6"
+            app:layout_constraintTop_toTopOf="@id/btn4"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <!-- Row 4 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn1"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_1"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toTopOf="@+id/btn0"
+            app:layout_constraintEnd_toStartOf="@+id/btn2"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn4"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn2"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_2"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btn1"
+            app:layout_constraintEnd_toStartOf="@+id/btn3"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btn1"
+            app:layout_constraintTop_toTopOf="@id/btn1"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn3"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_3"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btn1"
+            app:layout_constraintEnd_toStartOf="@+id/btnAdd"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btn2"
+            app:layout_constraintTop_toTopOf="@id/btn1"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAdd"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_add"
+            android:textColor="@color/accent_orange"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btn1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btn3"
+            app:layout_constraintTop_toTopOf="@id/btn1"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <!-- Row 5 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn0"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_0"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btnDot"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btn1"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDot"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_dot"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:backgroundTint="@color/btn_dark"
+            app:layout_constraintBottom_toBottomOf="@id/btn0"
+            app:layout_constraintEnd_toStartOf="@+id/btnEqual"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btn0"
+            app:layout_constraintTop_toTopOf="@id/btn0"
+            app:shapeAppearanceOverlay="@style/CircleButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEqual"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="160dp"
+            android:layout_height="72dp"
+            android:text="@string/btn_equal"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            app:backgroundTint="@color/accent_orange"
+            app:layout_constraintBottom_toBottomOf="@id/btn0"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/btnDot"
+            app:layout_constraintTop_toTopOf="@id/btn0"
+            app:shapeAppearanceOverlay="@style/RoundedButton" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
